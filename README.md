@@ -16,3 +16,9 @@ The layers and chimes are Ogg Vorbis files.
 copy of Crumpet Market asks for the exact file, at the exact commit, that it was built
 with. New music gets a new name.
 `scripts/music-pack.py` in Crumpet Market's repository packs it.
+
+## Licence
+
+The music is **not** under an open licence: all rights are reserved, and Crumpet's apps may
+download and play it. [LICENSE.md](LICENSE.md) says what that allows. It covers every file
+here, also at the older commits that the apps ask for.

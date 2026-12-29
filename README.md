@@ -1,6 +1,6 @@
-# Crumpet Music
+# Crumpet-BGM
 
-The music that [Crumpet Market](https://github.com/OnCrumpet/Crumpet-Market) plays on a
+The background music that [Crumpet Market](https://github.com/OnCrumpet/Crumpet-Market) plays on a
 TV. The app fetches it from here the first time the music is on, checks it against the
 SHA-256 written in the app, and keeps it on the device.
 
@@ -16,6 +16,10 @@ The layers and chimes are Ogg Vorbis files.
 copy of Crumpet Market asks for the exact file, at the exact commit, that it was built
 with. New music gets a new name.
 `scripts/music-pack.py` in Crumpet Market's repository packs it.
+
+This music was first kept in the repository Crumpet-Music, and Crumpet Market 0.12.0 still
+fetches it there. The commits are the same in both, so newer versions ask for the same
+commit here.
 
 ## Licence
 
